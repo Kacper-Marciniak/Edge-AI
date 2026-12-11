@@ -7,3 +7,5 @@ P*/data/
 *.pt
 *.onnx
 TEST_*
+*.tar
+*.gz
